@@ -3,6 +3,10 @@
 Your Home Assistant configuration assistant, powered by OpenCode V2. Use the
 terminal or OpenChamber web workspace with one shared, app-managed backend.
 
+## Upgrading to 3.6.1
+
+Stable **3.6.1** updates the pinned OpenCode V2 runtime from 2.5.1 to 2.6.4. Take a Home Assistant backup, then update the existing fork **OpenCode** add-on in place. The migration script validates and converts a copy of the 2.5.1 generation before activating 2.6.4; rollback requires the pre-upgrade backup.
+
 ## Upgrading to 3.6.0
 
 Stable **3.6.0** promotes **3.6.0b2**. Finish active requests, take a Home
@@ -522,7 +526,7 @@ at `/usr/share/doc/ha-opencode/NOTICE` and in this repository's
 
 ## OpenCode 3.3 at a glance
 
-- **Official V2 runtime**: CLI and plugin are pinned to OpenCode `2.5.1` using the official `@opencode` packages.
+- **Official V2 runtime**: CLI and plugin are pinned to OpenCode `2.6.4` using the official `@opencode` packages.
 - **Forward state upgrades**: Earlier V2 data upgrades through a validated private copy, preserving conversations, sign-ins and permissions. Successful upgrades remove obsolete generations; failed conversion preserves its input and reports an error. There is no application runtime fallback or rollback selector.
 - **V2-only runtime**: One pinned OpenCode V2 server replaces V1 and the runtime selector. The server runs as root for Home Assistant filesystem compatibility; its attached terminal runs as UID `60001`.
 - **Managed CLI**: `opencode` and `opencode2` address the same V2 server. `opencode status`, `opencode service status`, and `opencode api GET /api/info` inspect the existing server without starting another daemon.
@@ -1069,7 +1073,7 @@ native tools. The bridge preserves supplied request metadata but does not invent
 a room/device identity. Native errors should be reported rather than retried
 through broader administrative tools.
 
-Local qualification uses the pinned OpenCode `2.5.1` process, the app's MCP
+Local qualification uses the pinned OpenCode `2.6.4` process, the app's MCP
 registration/forwarding code, and controlled HA/provider fixtures. It covers
 prompt consumption, resource discovery, fresh native context calls, required
 argument validation and read-only policy. Resource reads/cancellation also have

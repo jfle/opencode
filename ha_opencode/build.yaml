@@ -9,7 +9,7 @@ build_from:
 args:
   NODE_VERSION: "26.13.1"
   # The only OpenCode runtime in this channel; CLI and plugin pins must match.
-  OPENCODE_V2_VERSION: "2.5.1"
+  OPENCODE_V2_VERSION: "2.6.4"
   # Release identity and immutable source; backend CLI remains pinned separately.
   OPENCHAMBER_VERSION: "2.10.0"
   OPENCHAMBER_REVISION: "1232eeb7bb6fdd94586e4e48bf7f669e33e10e0e"

@@ -10,6 +10,8 @@
 [![License][license-shield]][license]
 [![Maintenance][maintenance-shield]][github]
 
+> **jfle fork:** This repository is a maintenance fork of [`magnusoverli/opencode`](https://github.com/magnusoverli/opencode). It keeps the upstream add-on identity and data layout while pinning OpenCode V2 to a newer runtime when upstream has not yet released it. Stable images publish to `ghcr.io/jfle/ha_opencode`.
+
 **Transform your Home Assistant configuration with the power of AI**
 
 [Getting Started](#-getting-started) • [Features](#-features) • [Documentation][docs] • [Support](#-support)
@@ -48,7 +50,7 @@ preservation and backup-based rollback. Coming from 2.x? Follow the
 Go to **Settings** → **Apps** → **Install app** → **⋮** → **Repositories**.
 On older Home Assistant versions, use **Add-ons** → **Add-on Store** instead.
 
-Add: `https://github.com/magnusoverli/opencode`
+Add: `https://github.com/jfle/opencode`
 </details>
 
 ### 2. Install the Add-on
@@ -421,7 +423,7 @@ GitHub Actions; a local emulated arm64 build is not a release gate.
 Thank you to everyone who contributes code, reports issues, tests releases or
 improves the documentation!
 
-[![Contributors to this repository](https://contrib.rocks/image?repo=magnusoverli/opencode)][contributors]
+[![Contributors to this repository](https://contrib.rocks/image?repo=jfle/opencode)][contributors]
 
 [View contributors on GitHub][contributors]. The avatar image is automatically
 generated from GitHub contributor data by [contrib.rocks](https://contrib.rocks),
@@ -462,17 +464,17 @@ This distribution also includes third-party software, including OpenCode. Its co
 [cpu-req]: ./ha_opencode/DOCS.md#cpu-requirements
 [changelog]: ./ha_opencode/CHANGELOG.md
 [beta-changelog]: ./ha_opencode_beta/CHANGELOG.md
-[issues]: https://github.com/magnusoverli/opencode/issues
-[contributors]: https://github.com/magnusoverli/opencode/graphs/contributors
-[releases]: https://github.com/magnusoverli/opencode/releases
+[issues]: https://github.com/jfle/opencode/issues
+[contributors]: https://github.com/jfle/opencode/graphs/contributors
+[releases]: https://github.com/jfle/opencode/releases
 [license]: UNLICENSE
-[github]: https://github.com/magnusoverli/opencode
-[repo-add]: https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fmagnusoverli%2Fopencode
+[github]: https://github.com/jfle/opencode
+[repo-add]: https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fjfle%2Fopencode
 [repo-btn]: https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg
 
 <!-- Badges -->
-[version-shield]: https://img.shields.io/github/v/release/magnusoverli/opencode.svg?style=for-the-badge&label=stable%20release
-[beta-release-shield]: https://img.shields.io/github/v/release/magnusoverli/opencode?include_prereleases&filter=beta-v*&style=for-the-badge&label=beta%20release
+[version-shield]: https://img.shields.io/github/v/release/jfle/opencode.svg?style=for-the-badge&label=stable%20release
+[beta-release-shield]: https://img.shields.io/github/v/release/jfle/opencode?include_prereleases&filter=beta-v*&style=for-the-badge&label=beta%20release
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-orange.svg?style=for-the-badge
-[license-shield]: https://img.shields.io/github/license/magnusoverli/opencode.svg?style=for-the-badge
+[license-shield]: https://img.shields.io/github/license/jfle/opencode.svg?style=for-the-badge
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg?style=for-the-badge

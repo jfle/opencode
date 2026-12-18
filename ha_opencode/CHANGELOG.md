@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.6.1
+
+Fork maintenance release: update the pinned OpenCode V2 runtime from 2.5.1 to 2.6.4 (`@opencode/cli` and `@opencode/plugin`), including the package lock, migration upgrade source 2.5.1 -> 2.6.4 and CI test fixtures. The fork publishes stable images to `ghcr.io/jfle/ha_opencode` and keeps the existing Home Assistant add-on identity, data layout and upgrade path.
+
 ## 3.6.0
 
 **Back up first, then update the existing stable app in place.** This release promotes **3.6.0b2** with OpenCode CLI/plugin **2.5.1**, OpenChamber **2.10.0** and HAB **1.12.1**. The upgrade from 3.5.4 validates a copy of your history before switching. Stable and beta keep separate data. See the [upgrade and rollback notes](https://github.com/magnusoverli/opencode/blob/v3.6.0/ha_opencode/DOCS.md#upgrading-to-360).

@@ -17,7 +17,7 @@ test("stable promotion retains stable identity, storage defaults and optional sp
   const config = yaml("config.yaml");
   assert.equal(config.name, "OpenCode");
   assert.equal(config.slug, "ha_opencode");
-  assert.equal(config.image, "ghcr.io/magnusoverli/ha_opencode");
+  assert.equal(config.image, "ghcr.io/jfle/ha_opencode");
   assert.match(config.version, /^\d+\.\d+\.\d+$/);
   assert.equal(config.panel_title, "OpenCode");
   assert.equal(config.options.openchamber_allow_remote_speech, false);
@@ -38,7 +38,7 @@ test("stable promotion aligns the native runtime and immutable UI pins", () => {
   const build = yaml("build.yaml");
   const pkg = JSON.parse(read("rootfs/opt/opencode-v2-homeassistant/package.json"));
   const lock = JSON.parse(read("rootfs/opt/opencode-v2-homeassistant/package-lock.json"));
-  assert.equal(build.args.OPENCODE_V2_VERSION, "2.5.1");
+  assert.equal(build.args.OPENCODE_V2_VERSION, "2.6.4");
   assert.equal(pkg.dependencies["@opencode/cli"], build.args.OPENCODE_V2_VERSION);
   assert.equal(pkg.dependencies["@opencode/plugin"], build.args.OPENCODE_V2_VERSION);
   assert.deepEqual(lock.packages[""].dependencies, pkg.dependencies);
@@ -46,6 +46,7 @@ test("stable promotion aligns the native runtime and immutable UI pins", () => {
   assert.equal(pkg.devDependencies["opencode-stable-previous"], "npm:@opencode/cli@2.1.4");
   assert.equal(pkg.devDependencies["opencode-353-previous"], "npm:@opencode/cli@2.3.0");
   assert.equal(pkg.devDependencies["opencode-360b0-previous"], "npm:@opencode/cli@2.4.1");
+  assert.equal(pkg.devDependencies["opencode-264-previous"], "npm:@opencode/cli@2.5.1");
   assert.equal(build.args.OPENCHAMBER_VERSION, "2.10.0");
   assert.equal(build.args.OPENCHAMBER_REVISION, "1232eeb7bb6fdd94586e4e48bf7f669e33e10e0e");
   assert.equal(build.args.HAB_VERSION, "1.12.1");
